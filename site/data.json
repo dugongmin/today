@@ -1,6 +1,101 @@
 {
  "news": [
   {
+   "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+   "kind": "model",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 1,
+   "auto": true,
+   "pick": true,
+   "use": [
+    "평소 쓰던 질문 1개로 이전 답과 비교하기",
+    "틀린 부분을 찾아 원문으로 확인하기",
+    "회사 도면과 자료는 넣지 않기"
+   ],
+   "task": "새 AI 기능을 질문 1개로 시험해 보기"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "why": "영문 공식 발표입니다.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "kind": "model",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "KAIST, AI 시대 평가위한 커리큘럼 개편 착수",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261223194450",
+   "kind": "update",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "AI기본법 계도기간 종료 눈앞...코딧, 기업 맞춤형 '규제 체크 서비스' 출시",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261223180619",
+   "kind": "issue",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+   "kind": "update",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+   "kind": "ai",
+   "date": "2026-12-24",
+   "published": "2026-12-23",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "건축 설계 과정에서 생성형 AI를 활용하는 방법",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%ea%b1%b4%ec%b6%95-%ec%84%a4%ea%b3%84-%ea%b3%bc%ec%a0%95%ec%97%90%ec%84%9c-%ec%83%9d%ec%84%b1%ed%98%95-ai%eb%a5%bc-%ed%99%9c%ec%9a%a9%ed%95%98%eb%8a%94-%eb%b0%a9%eb%b2%95/",
+   "kind": "build",
+   "date": "2026-12-24",
+   "published": "2026-12-24",
+   "order": 7,
+   "auto": true
+  },
+  {
+   "title": "2026년, 세상에서 가장 아름다운 건축 24",
+   "why": "",
+   "source": "월간 디자인",
+   "url": "https://design.co.kr/article/186004/#utm_source=rss&utm_medium=rss&utm_campaign=2026%25eb%2585%2584-%25eb%25b2%25a0%25eb%25a5%25b4%25ec%2582%25ac%25ec%259c%25a0-%25ea%25b1%25b4%25ec%25b6%2595%25ec%2583%2581%25ec%259d%25b4-%25ec%2584%25a0%25ec%25a0%2595%25ed%2595%259c-%25ec%2598%25ac%25ed%2595%25b4%25ec%259d%2598-%25ea%25b1%25b4%25ec%25b6%2595-24",
+   "kind": "build",
+   "date": "2026-12-24",
+   "published": "2026-12-21",
+   "order": 8,
+   "auto": true
+  },
+  {
    "title": "An update on OpenAI’s approach to safety cases",
    "why": "영문 공식 발표입니다.",
    "source": "OpenAI",
