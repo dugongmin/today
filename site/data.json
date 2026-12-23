@@ -1,0 +1,198 @@
+{
+ "news": [
+  {
+   "date": "2026-12-23",
+   "kind": "feature",
+   "order": 1,
+   "pick": true,
+   "published": "2026-12-22",
+   "source": "AI타임스",
+   "task": "손스케치 한 장으로 3D 모형 만들기",
+   "title": "클로드, 대화로 3D 물체를 설계하는 기능 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+   "use": [
+    "손스케치 한 장을 넣어 작은 모형으로 만들기",
+    "벽과 지붕의 접합부를 3D로 만들어 내 단면과 비교하기",
+    "회사 도면 대신 직접 그린 연습용 그림만 사용하기"
+   ],
+   "why": "스케치나 CAD 파일을 넣고 말로 수정하는 베타 기능입니다. 설계 연습에 바로 쓸 수 있어 추천합니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "model",
+   "order": 1.2,
+   "published": "2026-12-21",
+   "source": "OpenAI",
+   "title": "OpenAI, 보안 전문 모델 GPT-6.2 Cyber 공개",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "why": "취약점을 찾고 고치는 모델입니다. 선정된 보안 고객만 사용할 수 있습니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "model",
+   "order": 1.3,
+   "published": "2026-12-20",
+   "source": "See.news",
+   "title": "구글, 코딩용 고속 모델 Gemini Helium 출시",
+   "url": "https://see.news/google-launches-gemini-helium-a-faster-ai-model-for-coding",
+   "why": "12월 18일 출시된 모델입니다. 무료 Gemini 앱에서도 자동 선택으로 사용됩니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "issue",
+   "order": 3.1,
+   "published": "2026-12-18",
+   "source": "서울신문",
+   "title": "정부, AI 기본법 개선안 공청회 개최",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500251",
+   "why": "채용·대출·진단에 AI를 쓰면 당사자에게 미리 알리는 방안을 논의했습니다. 확정된 내용은 아닙니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "issue",
+   "order": 3.2,
+   "published": "2026-12-22",
+   "source": "경향신문",
+   "title": "AI를 활용한 음악, 창작 기여가 있으면 저작권 등록",
+   "url": "https://khan.co.kr/article/202612222010001",
+   "why": "1월 4일부터 적용됩니다. 프롬프트만으로 만든 곡은 제외됩니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "feature",
+   "order": 2,
+   "published": "2026-12-23",
+   "source": "AI타임스",
+   "title": "일레븐랩스, 음성 입력과 회의 기록을 합친 앱 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
+   "why": "음성으로 메모를 입력하고 회의 내용을 요약합니다. 회사 회의에는 허락을 받고 사용하세요."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "issue",
+   "order": 3,
+   "published": "2026-12-22",
+   "source": "AI타임스",
+   "title": "AI 에이전트용 가짜 스킬 9000여 개 발견",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+   "why": "인기 순위를 부풀려 악성코드를 퍼뜨린 사례입니다. 출처를 모르는 스킬은 설치하지 마세요."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "build",
+   "order": 4,
+   "published": "2026-12-22",
+   "source": "건축사신문",
+   "title": "건축 실무자 10명 중 7명이 AI 사용",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21584",
+   "why": "설계 특화 AI를 활용하는 비율은 4.6%입니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "build",
+   "order": 5,
+   "published": "2026-12-17",
+   "source": "SPACE",
+   "title": "새건축사협의회와 SPACE, 아파트와 다세대 사이의 '중간주택' 탐색",
+   "url": "https://vmspace.com/report/report_view.html?base_seq=NDEyNw==",
+   "why": "두 기관이 함께 진행한 동네건축 설계공모 연재의 첫 글입니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "build",
+   "order": 6,
+   "published": "2026-12-18",
+   "source": "마실와이드",
+   "title": "메카누: 삶의 풍경에서 발견하는 건축",
+   "url": "https://masilwide.com/who-mecanoo-architecten/",
+   "why": "마실와이드의 건축가 소개 연재 Who?입니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "build",
+   "order": 7,
+   "published": "2026-12-20",
+   "source": "C3 Korea",
+   "title": "OMA와 크리스 반 두인, 연호지 옆 미디어아트 갤러리 설계",
+   "url": "https://www.c3korea.net/oma-x-%ed%81%ac%eb%a6%ac%ec%8a%a4-%eb%b0%98-%eb%91%90%ec%9d%b8-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%97%b0%ed%98%b8%ec%a7%80-%eb%af%b8%eb%94%94%ec%96%b4%ec%95%84%ed%8a%b8-%ea%b0%a4%eb%9f%ac%eb%a6%ac/",
+   "why": "오래된 저수지 주변에 계획된 국내 프로젝트입니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "build",
+   "order": 8,
+   "published": "2026-12-16",
+   "source": "SPACE",
+   "title": "민워크샵 대담: 디테일, 비움, 모순",
+   "url": "https://vmspace.com/report/report_view.html?base_seq=NDEzNA==",
+   "why": "갤러리에 쓴 디테일이 다음 작업으로 이어진 과정을 다룹니다."
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "model",
+   "order": 1.1,
+   "published": "2026-12-21",
+   "source": "Anthropic",
+   "title": "Claude Opus 5.6·Sonnet 5.6 출시",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "why": "Sonnet 5.6은 무료 이용자의 기본 모델입니다. Opus 5.6은 유료 요금제에서 사용합니다."
+  }
+ ],
+ "shows": [
+  {
+   "end": "2027-02-28",
+   "fee": "무료",
+   "note": "돌, 흙, 콘크리트, 목재 등 10가지 재료를 다루는 BIG의 국내 첫 기획전입니다. 월요일 휴관.",
+   "order": 1,
+   "place": "서울도시건축전시관",
+   "start": "2026-11-07",
+   "tag": "건축",
+   "title": "BIG 〈MATERIALISM〉",
+   "url": "https://vmspace.com/news/news_view.html?base_seq=NDExMA=="
+  },
+  {
+   "end": "2027-03-28",
+   "fee": "",
+   "note": "",
+   "order": 5,
+   "place": "퐁피두센터 한화",
+   "start": "2026-11-24",
+   "tag": "미술",
+   "title": "샤갈, 너머의 여정",
+   "url": "https://design.co.kr/article/185948/"
+  },
+  {
+   "end": "2027-01-24",
+   "fee": "",
+   "note": "",
+   "order": 3,
+   "place": "신세계 본점 더 헤리티지",
+   "start": "2026-11-25",
+   "tag": "재료",
+   "title": "한지의 능력",
+   "url": "https://design.co.kr/article/185948/"
+  },
+  {
+   "end": "2027-04-11",
+   "fee": "",
+   "note": "",
+   "order": 4,
+   "place": "국립현대미술관 서울",
+   "start": "2026-11-27",
+   "tag": "미술",
+   "title": "읽기의 기술",
+   "url": "https://design.co.kr/article/185948/"
+  },
+  {
+   "end": "2027-01-31",
+   "fee": "무료",
+   "note": "2027년 개관하는 박물관의 소장품과 전시를 미리 공개합니다. 월요일, 1월 1일 휴관.",
+   "order": 2,
+   "place": "국토발전전시관",
+   "start": "2026-12-15",
+   "tag": "건축",
+   "title": "미리 만나는 국립도시건축박물관",
+   "url": "https://vmspace.com/news/news_view.html?base_seq=NDEzMg=="
+  }
+ ]
+}
