@@ -1,6 +1,90 @@
 {
  "news": [
   {
+   "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+   "kind": "feature",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 1,
+   "auto": true,
+   "pick": true,
+   "use": [
+    "파일 이름 정리처럼 반복되는 일 1개 맡겨 보기",
+    "결과를 직접 확인한 뒤 사용하기",
+    "회사 도면과 자료는 넣지 않기"
+   ],
+   "task": "반복 작업 1개를 AI로 줄여 보기"
+  },
+  {
+   "title": "오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+   "kind": "model",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+   "kind": "ai",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261225103413",
+   "kind": "issue",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261221101825",
+   "kind": "issue",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "로헬리오 살모나 라틴아메리카 건축상, 개방적이고 공동의 공간 조성을 위한 17명의 파이널리스트 발표",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%eb%a1%9c%ed%97%ac%eb%a6%ac%ec%98%a4-%ec%82%b4%eb%aa%a8%eb%82%98-%eb%9d%bc%ed%8b%b4%ec%95%84%eb%a9%94%eb%a6%ac%ec%b9%b4-%ea%b1%b4%ec%b6%95%ec%83%81-%ea%b0%9c%eb%b0%a9%ec%a0%81%ec%9d%b4%ea%b3%a0/",
+   "kind": "build",
+   "date": "2026-12-26",
+   "published": "2026-12-26",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "[Beyond Archi] 물의 움직임을 기억하는 벽 : Chenhu Wetland Art Center",
+   "why": "",
+   "source": "마실와이드",
+   "url": "https://masilwide.com/beyond-archi-2612-2/",
+   "kind": "build",
+   "date": "2026-12-26",
+   "published": "2026-12-25",
+   "order": 7,
+   "auto": true
+  },
+  {
    "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
    "why": "",
    "source": "AI타임스",
