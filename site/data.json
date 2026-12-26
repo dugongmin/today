@@ -1,6 +1,72 @@
 {
  "news": [
   {
+   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "kind": "issue",
+   "date": "2026-12-27",
+   "published": "2026-12-26",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261226213825",
+   "kind": "issue",
+   "date": "2026-12-27",
+   "published": "2026-12-26",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+   "kind": "issue",
+   "date": "2026-12-27",
+   "published": "2026-12-26",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+   "kind": "issue",
+   "date": "2026-12-27",
+   "published": "2026-12-26",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "미 국방부, 사이버 작전 전반에 AI 적용",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261226210021",
+   "kind": "ai",
+   "date": "2026-12-27",
+   "published": "2026-12-26",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "Lumion으로 맞춤형 건축 도면 만들기",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/lumion%ec%9c%bc%eb%a1%9c-%eb%a7%9e%ec%b6%a4%ed%98%95-%ea%b1%b4%ec%b6%95-%eb%8f%84%eb%a9%b4-%eb%a7%8c%eb%93%a4%ea%b8%b0/",
+   "kind": "build",
+   "date": "2026-12-27",
+   "published": "2026-12-27",
+   "order": 6,
+   "auto": true
+  },
+  {
    "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
    "why": "",
    "source": "AI타임스",
