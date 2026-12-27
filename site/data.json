@@ -1,6 +1,79 @@
 {
  "news": [
   {
+   "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+   "kind": "feature",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 1,
+   "auto": true,
+   "pick": true,
+   "use": [
+    "방 하나를 간단한 3D로 만들어 보기",
+    "직접 그린 연습용 단면과 비교하기",
+    "회사 도면과 자료는 넣지 않기"
+   ],
+   "task": "AI로 방 하나를 3D로 만들어 보기"
+  },
+  {
+   "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+   "kind": "model",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+   "kind": "issue",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "정부 CCTV 데이터 9만 4000장 무료 공개…재난안전 AI 개발 지원",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261227121552",
+   "kind": "issue",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261227095126",
+   "kind": "update",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "우간다의 The African SOUP School 1단계 설계, 알비시 키리모토와 Perkins&Will이 주도",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%ec%9a%b0%ea%b0%84%eb%8b%a4%ec%9d%98-the-african-soup-school-1%eb%8b%a8%ea%b3%84-%ec%84%a4%ea%b3%84-%ec%95%8c%eb%b9%84%ec%8b%9c-%ed%82%a4%eb%a6%ac%eb%aa%a8%ed%86%a0%ec%99%80-perkinswill%ec%9d%b4/",
+   "kind": "build",
+   "date": "2026-12-28",
+   "published": "2026-12-27",
+   "order": 6,
+   "auto": true
+  },
+  {
    "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
    "why": "",
    "source": "AI타임스",
