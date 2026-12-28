@@ -1,6 +1,94 @@
 {
  "news": [
   {
+   "title": "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 라이선스 잇따라",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218909",
+   "kind": "issue",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "'클로드', 단백질 서열 몰래 삭제 논란...앤트로픽 내부서도 발생",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218931",
+   "kind": "issue",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "메타 AI '뮤즈', 암호화 메시지 무단 열람 의혹...집단소송 제기",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218920",
+   "kind": "issue",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "why": "영문 공식 발표입니다.",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "kind": "ai",
+   "date": "2026-12-29",
+   "published": "2026-12-29",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "AI 비서 앱 주간 사용자 피클 314만 명…버드 2.6배로 90만 명",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261228214327",
+   "kind": "ai",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "김수근 건축기획展 ‘김수근의 주택3제:세이장’…1월 24일까지 인천 이음 1977서",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21594",
+   "kind": "build",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "브라질 집중: 이번 달 건축, 문화유산, 기후 회복력",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%eb%b8%8c%eb%9d%bc%ec%a7%88-%ec%a7%91%ec%a4%91-%ec%9d%b4%eb%b2%88-%eb%8b%ac-%ea%b1%b4%ec%b6%95-%eb%ac%b8%ed%99%94%ec%9c%a0%ec%82%b0-%ea%b8%b0%ed%9b%84-%ed%9a%8c%eb%b3%b5%eb%a0%a5/",
+   "kind": "build",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 7,
+   "auto": true
+  },
+  {
+   "title": "[곰터뷰] 기억의 여운이 머무는 공간, 인천가족공원 조성사업(3-3단계) 봉안당 증축공사 건축설계공모",
+   "why": "",
+   "source": "마실와이드",
+   "url": "https://masilwide.com/gometerview_261228/",
+   "kind": "build",
+   "date": "2026-12-29",
+   "published": "2026-12-28",
+   "order": 8,
+   "auto": true
+  },
+  {
    "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
    "why": "",
    "source": "AI타임스",
