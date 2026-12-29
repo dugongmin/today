@@ -1,6 +1,116 @@
 {
  "news": [
   {
+   "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+   "kind": "issue",
+   "date": "2026-12-30",
+   "published": "2026-12-30",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "'안전한 AI' 내세운 앤트로픽, 개인정보 수집 논란에 기능 삭제",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261229151835",
+   "kind": "issue",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218953",
+   "kind": "issue",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218983",
+   "kind": "issue",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261229182654",
+   "kind": "ai",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "why": "영문 공식 발표입니다.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "kind": "ai",
+   "date": "2026-12-30",
+   "published": "2026-12-30",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "포스터 앤 파트너스, 두바이 모터시티의 오피스 및 리테일 개발 설계",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%ed%8f%ac%ec%8a%a4%ed%84%b0-%ec%95%a4-%ed%8c%8c%ed%8a%b8%eb%84%88%ec%8a%a4-%eb%91%90%eb%b0%94%ec%9d%b4-%eb%aa%a8%ed%84%b0%ec%8b%9c%ed%8b%b0%ec%9d%98-%ec%98%a4%ed%94%bc%ec%8a%a4-%eb%b0%8f-%eb%a6%ac/",
+   "kind": "build",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 7,
+   "auto": true
+  },
+  {
+   "title": "조달청, 공공건축 친환경 설계기준 마련…공공청사·의료·교육연구·전시시설 등 4개 유형",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21600",
+   "kind": "build",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 8,
+   "auto": true
+  },
+  {
+   "title": "서울시 건축안전 유공자 건축사 등 20명 표창",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21593",
+   "kind": "build",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 9,
+   "auto": true
+  },
+  {
+   "title": "침묵과 빛의 건축, 루이스 칸이 남긴 유일한 극장",
+   "why": "",
+   "source": "월간 디자인",
+   "url": "https://design.co.kr/article/186690/#utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b9%25a8%25eb%25ac%25b5%25ea%25b3%25bc-%25eb%25b9%259b%25ec%259d%2598-%25ea%25b1%25b4%25ec%25b6%2595-%25eb%25a3%25a8%25ec%259d%25b4%25ec%258a%25a4-%25ec%25b9%25b8%25ec%259d%25b4-%25eb%2582%25a8%25ea%25b8%25b4-%25ec%259c%25a0%25ec%259d%25bc%25ed%2595%259c-%25ea%25b7%25b9%25ec%259e%25a5",
+   "kind": "build",
+   "date": "2026-12-30",
+   "published": "2026-12-29",
+   "order": 10,
+   "auto": true
+  },
+  {
    "title": "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 라이선스 잇따라",
    "why": "",
    "source": "AI타임스",
