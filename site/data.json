@@ -1,6 +1,116 @@
 {
  "news": [
   {
+   "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+   "kind": "issue",
+   "date": "2026-12-31",
+   "published": "2026-12-31",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+   "kind": "issue",
+   "date": "2026-12-31",
+   "published": "2026-12-31",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+   "kind": "issue",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "테스트뮤 AI, Linux와 macOS에서 GitHub Actions 워크플로 실행하는 TestMu Embody Runners 출시",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261231031003",
+   "kind": "ai",
+   "date": "2026-12-31",
+   "published": "2026-12-31",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261230224019",
+   "kind": "ai",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "why": "영문 공식 발표입니다.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "kind": "ai",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "[시론] AI 시대, 건축사의 역할은?",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21605",
+   "kind": "build",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 7,
+   "auto": true
+  },
+  {
+   "title": "2026 서울디자인페스티벌 리뷰 ② 디자인 스페셜리스트 특별전",
+   "why": "",
+   "source": "월간 디자인",
+   "url": "https://design.co.kr/article/185810/#utm_source=rss&utm_medium=rss&utm_campaign=2026-%25ec%2584%259c%25ec%259a%25b8%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8%25ed%258e%2598%25ec%258a%25a4%25ed%258b%25b0%25eb%25b2%258c-%25eb%25a6%25ac%25eb%25b7%25b0-%25e2%2591%25a1-%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8-%25ec%258a%25a4%25ed%258e%2598%25ec%2585%259c%25eb%25a6%25ac%25ec%258a%25a4%25ed%258a%25b8",
+   "kind": "build",
+   "date": "2026-12-31",
+   "published": "2026-12-31",
+   "order": 8,
+   "auto": true
+  },
+  {
+   "title": "[해외 건축 동향] ‘내일의 동네’로 본 프랑스 주민참여형 도시재생",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21615",
+   "kind": "build",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 9,
+   "auto": true
+  },
+  {
+   "title": "OMA와 시게마쓰 쇼헤이가 홍콩 K11 MUSEA에서 루이비통 비저너리 저니즈 전시를 설계",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/oma%ec%99%80-%ec%8b%9c%ea%b2%8c%eb%a7%88%ec%93%b0-%ec%87%bc%ed%97%a4%ec%9d%b4%ea%b0%80-%ed%99%8d%ec%bd%a9-k11-musea%ec%97%90%ec%84%9c-%eb%a3%a8%ec%9d%b4%eb%b9%84%ed%86%b5-%eb%b9%84%ec%a0%80%eb%84%88/",
+   "kind": "build",
+   "date": "2026-12-31",
+   "published": "2026-12-30",
+   "order": 10,
+   "auto": true
+  },
+  {
    "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
    "why": "",
    "source": "AI타임스",
@@ -790,66 +900,6 @@
    "title": "AI 에이전트용 가짜 스킬 9000여 개 발견",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
    "why": "인기 순위를 부풀려 악성코드를 퍼뜨린 사례입니다. 출처를 모르는 스킬은 설치하지 마세요."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "build",
-   "order": 4,
-   "published": "2026-12-22",
-   "source": "건축사신문",
-   "title": "건축 실무자 10명 중 7명이 AI 사용",
-   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21584",
-   "why": "설계 특화 AI를 활용하는 비율은 4.6%입니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "build",
-   "order": 5,
-   "published": "2026-12-17",
-   "source": "SPACE",
-   "title": "새건축사협의회와 SPACE, 아파트와 다세대 사이의 '중간주택' 탐색",
-   "url": "https://vmspace.com/report/report_view.html?base_seq=NDEyNw==",
-   "why": "두 기관이 함께 진행한 동네건축 설계공모 연재의 첫 글입니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "build",
-   "order": 6,
-   "published": "2026-12-18",
-   "source": "마실와이드",
-   "title": "메카누: 삶의 풍경에서 발견하는 건축",
-   "url": "https://masilwide.com/who-mecanoo-architecten/",
-   "why": "마실와이드의 건축가 소개 연재 Who?입니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "build",
-   "order": 7,
-   "published": "2026-12-20",
-   "source": "C3 Korea",
-   "title": "OMA와 크리스 반 두인, 연호지 옆 미디어아트 갤러리 설계",
-   "url": "https://www.c3korea.net/oma-x-%ed%81%ac%eb%a6%ac%ec%8a%a4-%eb%b0%98-%eb%91%90%ec%9d%b8-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%97%b0%ed%98%b8%ec%a7%80-%eb%af%b8%eb%94%94%ec%96%b4%ec%95%84%ed%8a%b8-%ea%b0%a4%eb%9f%ac%eb%a6%ac/",
-   "why": "오래된 저수지 주변에 계획된 국내 프로젝트입니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "build",
-   "order": 8,
-   "published": "2026-12-16",
-   "source": "SPACE",
-   "title": "민워크샵 대담: 디테일, 비움, 모순",
-   "url": "https://vmspace.com/report/report_view.html?base_seq=NDEzNA==",
-   "why": "갤러리에 쓴 디테일이 다음 작업으로 이어진 과정을 다룹니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "model",
-   "order": 1.1,
-   "published": "2026-12-21",
-   "source": "Anthropic",
-   "title": "Claude Opus 5.6·Sonnet 5.6 출시",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "why": "Sonnet 5.6은 무료 이용자의 기본 모델입니다. Opus 5.6은 유료 요금제에서 사용합니다."
   }
  ],
  "shows": [
