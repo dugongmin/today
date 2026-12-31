@@ -1,6 +1,105 @@
 {
  "news": [
   {
+   "title": "카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219057",
+   "kind": "issue",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "알리바바, '큐원 이미지 3.5' 출시...\"500번 수정해도 원본 유지\"",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219068",
+   "kind": "model",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219067",
+   "kind": "model",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "텐센트 클라우드 AI 게이트웨이, 한 진입점에서 AI 호출을 통합 관리하는 새 버전 공개",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261231181013",
+   "kind": "update",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261231161758",
+   "kind": "ai",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "포스터 앤 파트너스, 포용적 공간 설계를 위한 백서 발간",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%ed%8f%ac%ec%8a%a4%ed%84%b0-%ec%95%a4-%ed%8c%8c%ed%8a%b8%eb%84%88%ec%8a%a4-%ed%8f%ac%ec%9a%a9%ec%a0%81-%ea%b3%b5%ea%b0%84-%ec%84%a4%ea%b3%84%eb%a5%bc-%ec%9c%84%ed%95%9c-%eb%b0%b1%ec%84%9c-%eb%b0%9c/",
+   "kind": "build",
+   "date": "2027-01-01",
+   "published": "2027-01-01",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "2026 서울디자인페스티벌 리뷰 ③ 하이라이트 전시",
+   "why": "",
+   "source": "월간 디자인",
+   "url": "https://design.co.kr/article/185827/#utm_source=rss&utm_medium=rss&utm_campaign=2026-%25ec%2584%259c%25ec%259a%25b8%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8%25ed%258e%2598%25ec%258a%25a4%25ed%258b%25b0%25eb%25b2%258c-%25eb%25a6%25ac%25eb%25b7%25b0-%25e2%2591%25a2-%25ed%2595%2598%25ec%259d%25b4%25eb%259d%25bc%25ec%259d%25b4%25ed%258a%25b8-%25ec%25a0%2584%25ec%258b%259c",
+   "kind": "build",
+   "date": "2027-01-01",
+   "published": "2026-12-31",
+   "order": 7,
+   "auto": true
+  },
+  {
+   "title": "국토부, 「건축사법」 하위법령 개정안 입법예고…건축사 실무 수련항목 구체화·최소 수련일 줄어",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21604",
+   "kind": "build",
+   "date": "2027-01-01",
+   "published": "2026-12-30",
+   "order": 8,
+   "auto": true
+  },
+  {
+   "title": "특정건축물 양성화 본격 시행…건축사가 짚어야 할 핵심 체크리스트는",
+   "why": "",
+   "source": "건축사신문",
+   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21601",
+   "kind": "build",
+   "date": "2027-01-01",
+   "published": "2026-12-30",
+   "order": 9,
+   "auto": true
+  },
+  {
    "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
    "why": "",
    "source": "AI타임스",
@@ -801,105 +900,6 @@
    "published": "2026-12-22",
    "order": 8,
    "auto": true
-  },
-  {
-   "title": "건축연구원, 대가체계 마련·설계도서 품질향상 등 주요 연구성과 공유",
-   "why": "",
-   "source": "건축사신문",
-   "url": "https://www.ancnews.kr/news/articleView.html?idxno=21585",
-   "kind": "build",
-   "date": "2026-12-23",
-   "published": "2026-12-22",
-   "order": 9,
-   "auto": true
-  },
-  {
-   "title": "[곰터뷰] 아이들을 위한 작은 우주, 아이행복 돌봄교육 복합커뮤니티센터 건립 건축설계공모",
-   "why": "",
-   "source": "마실와이드",
-   "url": "https://masilwide.com/gometerview_261221/",
-   "kind": "build",
-   "date": "2026-12-23",
-   "published": "2026-12-21",
-   "order": 10,
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "feature",
-   "order": 1,
-   "pick": true,
-   "published": "2026-12-22",
-   "source": "AI타임스",
-   "task": "손스케치 한 장으로 3D 모형 만들기",
-   "title": "클로드, 대화로 3D 물체를 설계하는 기능 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
-   "use": [
-    "손스케치 한 장을 넣어 작은 모형으로 만들기",
-    "벽과 지붕의 접합부를 3D로 만들어 내 단면과 비교하기",
-    "회사 도면 대신 직접 그린 연습용 그림만 사용하기"
-   ],
-   "why": "스케치나 CAD 파일을 넣고 말로 수정하는 베타 기능입니다. 설계 연습에 바로 쓸 수 있어 추천합니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "model",
-   "order": 1.2,
-   "published": "2026-12-21",
-   "source": "OpenAI",
-   "title": "OpenAI, 보안 전문 모델 GPT-6.2 Cyber 공개",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-   "why": "취약점을 찾고 고치는 모델입니다. 선정된 보안 고객만 사용할 수 있습니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "model",
-   "order": 1.3,
-   "published": "2026-12-20",
-   "source": "See.news",
-   "title": "구글, 코딩용 고속 모델 Gemini Helium 출시",
-   "url": "https://see.news/google-launches-gemini-helium-a-faster-ai-model-for-coding",
-   "why": "12월 18일 출시된 모델입니다. 무료 Gemini 앱에서도 자동 선택으로 사용됩니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "issue",
-   "order": 3.1,
-   "published": "2026-12-18",
-   "source": "서울신문",
-   "title": "정부, AI 기본법 개선안 공청회 개최",
-   "url": "https://www.seoul.co.kr/news/economy/2026/12/18/20261218500251",
-   "why": "채용·대출·진단에 AI를 쓰면 당사자에게 미리 알리는 방안을 논의했습니다. 확정된 내용은 아닙니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "issue",
-   "order": 3.2,
-   "published": "2026-12-22",
-   "source": "경향신문",
-   "title": "AI를 활용한 음악, 창작 기여가 있으면 저작권 등록",
-   "url": "https://khan.co.kr/article/202612222010001",
-   "why": "1월 4일부터 적용됩니다. 프롬프트만으로 만든 곡은 제외됩니다."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "feature",
-   "order": 2,
-   "published": "2026-12-23",
-   "source": "AI타임스",
-   "title": "일레븐랩스, 음성 입력과 회의 기록을 합친 앱 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
-   "why": "음성으로 메모를 입력하고 회의 내용을 요약합니다. 회사 회의에는 허락을 받고 사용하세요."
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "issue",
-   "order": 3,
-   "published": "2026-12-22",
-   "source": "AI타임스",
-   "title": "AI 에이전트용 가짜 스킬 9000여 개 발견",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
-   "why": "인기 순위를 부풀려 악성코드를 퍼뜨린 사례입니다. 출처를 모르는 스킬은 설치하지 마세요."
   }
  ],
  "shows": [
