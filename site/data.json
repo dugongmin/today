@@ -1,6 +1,83 @@
 {
  "news": [
   {
+   "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+   "kind": "issue",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 1,
+   "auto": true
+  },
+  {
+   "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+   "kind": "issue",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 2,
+   "auto": true
+  },
+  {
+   "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+   "why": "",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+   "kind": "issue",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 3,
+   "auto": true
+  },
+  {
+   "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20270101111743",
+   "kind": "issue",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 4,
+   "auto": true
+  },
+  {
+   "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안",
+   "why": "",
+   "source": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261231193136",
+   "kind": "issue",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 5,
+   "auto": true
+  },
+  {
+   "title": "수자원 위기에 대응하는 대성당과 파빌리온으로 탈바꿈한 옛 교도소 — 이번 주 리뷰",
+   "why": "",
+   "source": "C3 Korea",
+   "url": "https://www.c3korea.net/%ec%88%98%ec%9e%90%ec%9b%90-%ec%9c%84%ea%b8%b0%ec%97%90-%eb%8c%80%ec%9d%91%ed%95%98%eb%8a%94-%eb%8c%80%ec%84%b1%eb%8b%b9%ea%b3%bc-%ed%8c%8c%eb%b9%8c%eb%a6%ac%ec%98%a8%ec%9c%bc%eb%a1%9c-%ed%83%88/",
+   "kind": "build",
+   "date": "2027-01-02",
+   "published": "2027-01-02",
+   "order": 6,
+   "auto": true
+  },
+  {
+   "title": "[Who?] MUFU Architectural Performance Studio: 움직임으로 완성되는 공간",
+   "why": "",
+   "source": "마실와이드",
+   "url": "https://masilwide.com/who-mufu-architectural-performance-studio/",
+   "kind": "build",
+   "date": "2027-01-02",
+   "published": "2027-01-01",
+   "order": 7,
+   "auto": true
+  },
+  {
    "title": "카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간",
    "why": "",
    "source": "AI타임스",
@@ -822,83 +899,6 @@
    "date": "2026-12-23",
    "published": "2026-12-22",
    "order": 1,
-   "auto": true
-  },
-  {
-   "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
-   "why": "",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218790",
-   "kind": "issue",
-   "date": "2026-12-23",
-   "published": "2026-12-23",
-   "order": 2,
-   "auto": true
-  },
-  {
-   "title": "일레븐랩스, 회의 기록부터 문서 작성까지…AI 데스크톱 앱 공개",
-   "why": "",
-   "source": "ZDNet Korea",
-   "url": "https://zdnet.co.kr/view/?no=20261223150935",
-   "kind": "feature",
-   "date": "2026-12-23",
-   "published": "2026-12-23",
-   "order": 3,
-   "auto": true
-  },
-  {
-   "title": "오픈베이스, 생성형 AI 데이터 유출·침해 확산 막는 보안 전략 제시",
-   "why": "",
-   "source": "ZDNet Korea",
-   "url": "https://zdnet.co.kr/view/?no=20261223142913",
-   "kind": "issue",
-   "date": "2026-12-23",
-   "published": "2026-12-23",
-   "order": 4,
-   "auto": true
-  },
-  {
-   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-   "why": "",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
-   "kind": "feature",
-   "date": "2026-12-23",
-   "published": "2026-12-23",
-   "order": 5,
-   "auto": true
-  },
-  {
-   "title": "딥시크, 하루 100조개 토큰 처리...저비용 AI 서비스 비결 공개",
-   "why": "",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218757",
-   "kind": "model",
-   "date": "2026-12-23",
-   "published": "2026-12-22",
-   "order": 6,
-   "auto": true
-  },
-  {
-   "title": "〈2026 내일을 여는 디자인〉전",
-   "why": "",
-   "source": "월간 디자인",
-   "url": "https://design.co.kr/article/185784/#utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2580%25882026-%25eb%2582%25b4%25ec%259d%25bc%25ec%259d%2584-%25ec%2597%25ac%25eb%258a%2594-%25eb%2594%2594%25ec%259e%2590%25ec%259d%25b8%25e3%2580%2589%25ec%25a0%2584",
-   "kind": "build",
-   "date": "2026-12-23",
-   "published": "2026-12-23",
-   "order": 7,
-   "auto": true
-  },
-  {
-   "title": "정중하지 않은 해결책: 다중위기 시대의 건축 — 리암 영의 루이지애나 채널 인터뷰",
-   "why": "",
-   "source": "C3 Korea",
-   "url": "https://www.c3korea.net/%ec%a0%95%ec%a4%91%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%80-%ed%95%b4%ea%b2%b0%ec%b1%85-%eb%8b%a4%ec%a4%91%ec%9c%84%ea%b8%b0-%ec%8b%9c%eb%8c%80%ec%9d%98-%ea%b1%b4%ec%b6%95-%eb%a6%ac%ec%95%94/",
-   "kind": "build",
-   "date": "2026-12-23",
-   "published": "2026-12-22",
-   "order": 8,
    "auto": true
   }
  ],
